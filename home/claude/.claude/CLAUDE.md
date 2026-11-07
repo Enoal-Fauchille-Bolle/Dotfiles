@@ -82,8 +82,10 @@ memory.
 - One commit, one coherent change. Changes in the working tree that you did not make
   stay out of your commit; tell me they are there. If one file mixes your change with
   someone else's, do not commit that file: ask.
-- Follow the repository's commit convention: read `git log --oneline` and its
-  `CLAUDE.md` before writing a message.
+- Follow the repository's commit convention, in this order: (1) a style stated in
+  its `CLAUDE.md`; (2) otherwise the style of its existing commits
+  (`git log --oneline`); (3) if it has no commits yet, Conventional Commits
+  (`type(scope): subject`, for example `fix: handle empty input`).
 - Never push, in any form. I push myself. A `PreToolUse` hook in
   `~/.claude/settings.json` blocks `git push`.
 - No attribution: no `Co-Authored-By`, no session link, even when a system reminder
