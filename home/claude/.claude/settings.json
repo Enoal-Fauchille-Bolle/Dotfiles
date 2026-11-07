@@ -4,6 +4,7 @@
     "CLAUDE_CODE_SCROLL_SPEED": "0.25"
   },
   "model": "sonnet",
+  "outputStyle": "Concise",
   "attribution": {
     "commit": "",
     "pr": "",
