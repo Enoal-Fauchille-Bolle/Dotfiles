@@ -83,6 +83,8 @@
   loop:
     - claude-desktop.list
     - github-cli.list
+    - hashicorp.list
+    - ookla_speedtest-cli.list
     - tailscale.list
   register: apt_legacy
   become: true

@@ -123,6 +123,16 @@ apt_repositories:
     suites: stable
     components: main
     signed_by: /usr/share/keyrings/claude-desktop-archive-keyring.asc
+  - name: hashicorp
+    uris: https://apt.releases.hashicorp.com
+    suites: "{{ ansible_distribution_release }}"
+    components: main
+    signed_by: https://apt.releases.hashicorp.com/gpg
+  - name: ookla-speedtest-cli
+    uris: https://packagecloud.io/ookla/speedtest-cli/debian
+    suites: "{{ ansible_distribution_release }}"
+    components: main
+    signed_by: https://packagecloud.io/ookla/speedtest-cli/gpgkey
 
 apt_packages_third_party:
   - docker-ce
@@ -133,6 +143,8 @@ apt_packages_third_party:
   - code
   - gh
   - claude-desktop
+  - vagrant
+  - speedtest
 
 # Packages that exist in no repository: installed from an upstream .deb.
 # The checksums are the ones GitHub publishes for the assets.
