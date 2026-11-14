@@ -66,6 +66,12 @@ Writing rules:
 
 - Paths, identifiers, commands, error messages and numbers **verbatim**, paths in full
   from `/` or `~`.
+- Never write a placeholder between angle brackets (`<sim>`, `<path>`, `<name>`) in the
+  text of the handoff: Obsidian reads it as an HTML tag and breaks the rendering of
+  the lines around it. Write the placeholder in capitals (`SIM`, `PATH`), or as a shell
+  variable (`$SIM`), and say once what it stands for. This applies to commands and
+  prose alike, inside backticks or not. The `<...>` signs in this skill's own template
+  are for you to fill in: they never appear in the file you write.
 - Leave out an uncertain fact rather than rebuild it from memory.
 - Written for a conversation that knows nothing: no "as seen above".
 - Aim for ~2k tokens.
