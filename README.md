@@ -66,7 +66,7 @@ Each folder in `home/` mirrors `$HOME`, so `home/zsh/.zshrc` becomes a link at `
 | `git` | Global Git configuration and ignores. |
 | `input-remapper` | Keyboard and mouse presets, loaded at login. |
 | `mise` | Global Node version and mise settings. |
-| `scripts` | Executables for `~/.local/bin`: restic backup, snapshot browser, battery alert, VPN toggle, mouse daemon. |
+| `scripts` | Executables for `~/.local/bin`: restic backup, snapshot browser, battery alert, VPN toggle, mouse daemon, GNOME app folders saver. |
 | `ssh` | SSH client configuration, without keys or private hosts. |
 | `systemd` | User units and timers for the backup, the battery alert and the mouse daemon. |
 | `wakatime` | WakaTime settings. The API key is read from `~/.wakatime.key`. |

@@ -1,0 +1,18 @@
+#!/bin/bash
+# save-app-folders: copy the live GNOME app folders (Super+A grid) into the
+# dconf template of the Dotfiles Ansible role, then show what changed.
+# Workflow: drag apps into folders in GNOME, run this script, commit.
+set -euo pipefail
+
+DOTFILES_DIR="$HOME/Dotfiles"
+TEMPLATE="ansible/roles/desktop/dconf/templates/app-folders.ini"
+
+dconf dump /org/gnome/desktop/app-folders/ > "$DOTFILES_DIR/$TEMPLATE"
+
+if git -C "$DOTFILES_DIR" diff --quiet -- "$TEMPLATE"; then
+    echo "No change: the repository already matches the live app folders."
+else
+    git -C "$DOTFILES_DIR" diff --word-diff -- "$TEMPLATE"
+    echo
+    echo "Saved to $DOTFILES_DIR/$TEMPLATE (not committed)."
+fi
