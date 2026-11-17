@@ -310,7 +310,6 @@ flatpak_apps:
       - org.gnome.Extensions
       - org.gnome.World.PikaBackup
       - org.kde.krita
-      - org.libreoffice.LibreOffice
       - org.localsend.localsend_app
       - org.prismlauncher.PrismLauncher
       - org.videolan.VLC
