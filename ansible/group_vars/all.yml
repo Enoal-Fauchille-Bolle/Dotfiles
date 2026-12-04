@@ -344,6 +344,7 @@ gnome_extensions:
   - vscode-search-provider@mrmarble.github.com
   - weatherornot@somepaulo.github.io
   - top-bar-organizer@julian.gse.jsts.xyz
+  - appindicatorsupport@rgcjonas.gmail.com
 
 nerd_fonts_version: v3.4.0
 # The checksums are in the SHA-256.txt of the release.
