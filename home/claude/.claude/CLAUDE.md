@@ -169,7 +169,7 @@ and do not invent an alert. What each one requires you to tell me:
 | `CONTEXT_STOP` | ~300k. Propose `/clear`, with the handoff just before. |
 | `COST` | ≥ $15: a third of a 5 h window in this conversation alone. |
 | `QUOTA_5H` | More than 10 points ahead of pace, or ≥ 90 %: do not start new work, finish the current one. |
-| `QUOTA_7D` | More than 10 points ahead of pace, or ≥ 90 %: I switch account or slow down. |
+| `QUOTA_7D` | More than 10 points ahead of pace, or ≥ 90 %: I slow down. |
 | `COLD_CACHE` | The next request rewrites the whole context at double price. |
 
 Pace (`pace`) is the share of the window already elapsed: the blue mark in my status
