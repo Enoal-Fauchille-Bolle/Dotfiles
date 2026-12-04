@@ -63,6 +63,7 @@ alias vencord='sh -c "$(curl -sS https://vencord.dev/install.sh)"'
 # alias cd="z"
 # alias cdi="zi"
 alias docker-compose="docker compose"
+alias batcat="batcat --paging=never"
 
 ##############################################################################
 
