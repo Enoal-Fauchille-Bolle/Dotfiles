@@ -1,5 +1,6 @@
 Call me Enoal at the beginning of every response.
-Answer in the language of my message.
+Answer in the language of my message: when I write in French, answer in French. This
+wins over any project instruction that names another conversation language.
 
 ## Working with me
 
